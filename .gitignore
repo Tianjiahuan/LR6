@@ -1,0 +1,14 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.gguf
+*.db
+*.db-wal
+*.db-shm
+mlartifacts/
+mlruns/
+.env
+.env.*
